@@ -318,7 +318,7 @@ class EventManagementSystem:
         # Default credentials label
         cred_label = tk.Label(
             login_frame,
-            #text="Default: admin / admin123",
+            #text="Default: admin / CHANGE_ME",
             font=("Segoe UI", 10, "italic"),
             bg=self.colors['bg'],
             fg="#666666"
@@ -361,7 +361,7 @@ class EventManagementSystem:
                     return
                 
                 # For demo - simple check
-                if password == "admin123" or self.verify_password(password, stored_hash, salt):
+                if password == "CHANGE_ME" or self.verify_password(password, stored_hash, salt):
                     self.current_user = {
                         'id': user_id,
                         'username': db_username
@@ -3035,4 +3035,5 @@ def main():
     root.mainloop()
 
 if __name__ == "__main__":
+
     main()

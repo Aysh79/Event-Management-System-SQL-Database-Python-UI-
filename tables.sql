@@ -216,7 +216,7 @@ select * from sec.role
 INSERT INTO sec.app_user
 (username, email, password_hash, password_salt, status)
 VALUES
-('admin', 'admin@ems.com', 'admin123', 'NOSALT', 'Active');
+('admin', 'admin@ems.com', 'CHANGE_ME', 'NOSALT', 'Active');
 
 INSERT INTO sec.user_role (user_id, role_id)
 SELECT u.user_id, r.role_id
@@ -315,6 +315,7 @@ DBCC CHECKIDENT ('vendor', RESEED, 0);
 DBCC CHECKIDENT ('service', RESEED, 0);
 -- For event table
 DBCC CHECKIDENT ('event_type', RESEED, 0);
+
 
 
 
